@@ -1,0 +1,14 @@
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.GeneratedMSBuildEditorConfig.editorconfig
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.AssemblyInfoInputs.cache
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.AssemblyInfo.cs
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.csproj.CoreCompileInputs.cache
+/home/ismaeel/Documents/TextBasedRPGv2/bin/Debug/net8.0/TextBasedRPGv2
+/home/ismaeel/Documents/TextBasedRPGv2/bin/Debug/net8.0/TextBasedRPGv2.deps.json
+/home/ismaeel/Documents/TextBasedRPGv2/bin/Debug/net8.0/TextBasedRPGv2.runtimeconfig.json
+/home/ismaeel/Documents/TextBasedRPGv2/bin/Debug/net8.0/TextBasedRPGv2.dll
+/home/ismaeel/Documents/TextBasedRPGv2/bin/Debug/net8.0/TextBasedRPGv2.pdb
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.dll
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/refint/TextBasedRPGv2.dll
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.pdb
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/TextBasedRPGv2.genruntimeconfig.cache
+/home/ismaeel/Documents/TextBasedRPGv2/obj/Debug/net8.0/ref/TextBasedRPGv2.dll
